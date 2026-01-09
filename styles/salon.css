@@ -1,0 +1,79 @@
+#Salon {
+    margin: 14vh 0;
+}
+
+.vec5 {
+    position: absolute;
+    top: 1vh;
+    left: 75vh;
+    height: 18vh;
+}
+
+.salon-img {
+    background: url(../Imgs/dog6.png) no-repeat;
+    background-size: cover;
+    height: 80vh;
+    margin-top: 10vh;
+    padding: 6vh 5vh;
+    display: grid;
+    grid-template: repeat(2, 1fr) / repeat(3, 1fr);
+}
+
+.salon-block {
+    grid-column: 3;
+    grid-row: 2;
+    background-color: var(--cl-white);
+    color: var(--cl-brown);
+    padding: 5vh;
+}
+
+.salon-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 4vh;
+}
+
+.salon-text {
+    font-size: var(--fs-medium);
+    margin-bottom: 2vh;
+    font-weight: 500;
+}
+
+.btn-salon {
+    display: flex;
+    justify-self: end;
+}
+
+.salon-arrow {
+    border-radius: 100%;
+    background-color: rgba(179, 179, 179, 0.4);
+}
+
+.salon-arrow2 {
+    border-radius: 100%;
+    background-color: var(--cl-orange);
+    height: 6vh;
+    margin: 1.5vh;
+    transition: 0.2s linear;
+}
+
+.btn-salon:hover .salon-arrow2 {
+    background-color: var(--cl-white);
+}
+
+.ar {
+    filter: invert(1);
+    width: 4vh;
+    margin: 1vh;
+    transition: 0.2s linear;
+}
+
+.btn-salon:hover:hover .ar{
+    filter: invert(46%) sepia(67%) saturate(845%) 
+    hue-rotate(342deg) brightness(93%) contrast(86%);
+}
+
+.salon-text-inf {
+    font-size: var(--fs-small);
+    line-height: 1.3;
+}

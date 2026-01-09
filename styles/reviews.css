@@ -1,0 +1,132 @@
+#reviews {
+    background-color: rgb(250,248,249);
+    border-radius: 3.5vh 3.5vh 0 0;
+    padding: 14vh 0;
+}
+
+.vector6 {
+    position: absolute;
+    height: 9vh;
+    top: 2vh;
+    left: 50vh;
+}
+
+.btn-revi {
+    justify-self: end;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cl-orange);
+    border-radius: 50px;
+    border: 0.3vh solid var(--cl-orange);
+    text-decoration: none;
+    font-size: var(--fs-small);
+    font-weight: 600;
+    width: 40vh;
+    height: 10vh;
+    transition: 0.2s linear;
+}
+
+.btn-revi:hover {
+    background-color: var(--cl-orange);
+    color: var(--cl-white);
+}
+
+.grid-rev {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3vh;
+    margin: 11vh 0 8vh 0;
+}
+
+.block-r {
+    padding: 5vh;
+    color: var(--cl-brown);
+}
+
+.first-block {
+    background-color: var(--cl-gray);
+}
+
+.top-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr 0.5fr;
+}
+
+.pos-rev {
+    position: relative;
+}
+
+.pos-img {
+    height: 14vh;
+    width: 14vh;
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.pos-img-two {
+    height: 8vh;
+    width: 8vh;
+    border-radius: 100px;
+    overflow: hidden;
+    position: absolute;
+    top: 6vh;
+    left: 10vh;
+}
+
+.img-rev {
+    height: 14vh;
+    object-position: -3.5vh;
+}
+
+.img-rev-two {
+    height: 12vh;
+}
+
+.text-grid {
+    align-self: end;
+}
+
+.text-rev {
+    font-size: var(--fs-small);
+    margin: 3vh 0 0 0;
+}
+
+.text-rev span {
+    font-size: var(--fs-medium);
+    font-weight: 500;
+}
+
+.grid-star {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.star {
+    height: 2vh;
+}
+
+.grid-text-rev {
+    font-size: var(--fs-small);
+    line-height: 1.4;
+    margin-top: 4vh;
+}
+
+.text-down {
+    font-weight: 600;
+}
+
+.second-block {
+    background-color: var(--cl-white);
+}
+
+.list-r {
+    display: grid;
+    grid-template-columns: 12fr 2fr 12fr;
+}
+
+.list-grid-r {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-items: center;
+}

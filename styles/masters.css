@@ -1,0 +1,193 @@
+#masters {
+    margin-top: -3vh;
+    padding: 16vh 0 12vh 0;
+    background-color: rgb(250,248,249);
+    border-radius: 0 0 3.5vh 3.5vh;
+}
+
+.spec {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 10vh;
+}
+
+.grooms {
+    display: grid;
+    row-gap: 4vh;
+    grid-template: repeat(4, 1fr) / 0fr 1fr;
+}
+
+.line1 {
+    grid-row: 1/5;
+    width: 0.6vh;
+    background-color: var(--cl-gray);
+}
+
+.line2 {
+    background-color: var(--cl-orange);
+    width: 100%;
+    height: 20%;
+}
+
+.groom {
+    display: grid;
+    grid-template: 1fr / 0.5fr 1fr;
+    margin-left: 5vh;
+    text-decoration: none;
+}
+
+.gran {
+    height: 14vh;
+    width: 14vh;
+    overflow: hidden;
+    border-radius: 100px;
+}
+
+.groom-img {
+    height: 14vh;
+    object-position: -3.5vh;
+}
+
+.groom-text {
+    font-size: var(--fs-small);
+    color: var(--cl-brown);
+    line-height: 2;
+}
+
+.groom-text span {
+    font-weight: 600;
+}
+
+.groom-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--cl-white);
+}
+
+.groom-img-inf {
+    background: url(../Imgs/women1.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 50vh;
+}
+
+.groom-block {
+    width: 45vh;
+    margin: 5vh;
+}
+
+.groom-text-info {
+    font-size: var(--fs-small);
+    color: var(--cl-brown);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.groom-text-info span {
+    font-size: var(--fs-medium);
+    font-weight: 600;
+}
+
+.info-groom {
+    font-size: var(--fs-small);
+    color: var(--cl-brown);
+    margin-top: 4vh;
+}
+
+.li-groom {
+    margin-top: 2vh;
+    line-height: 1.4;
+}
+
+.li-groom span {
+    font-weight: 700;
+}
+
+.dec {
+    text-decoration: none;
+}
+
+.btn-groom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cl-orange);
+    color: var(--cl-white);
+    font-size: var(--fs-small);
+    height: 9vh;
+    transition: 0.3s linear;
+    margin: 6vh 0;
+    border-radius: 10vh;
+}
+
+.arrow-gr {
+    height: 3vh;
+    margin-left: 2vh;
+    filter: invert(1);
+}
+
+.groom-info a:hover .btn-groom{
+    background-color: rgb(228, 139, 92);
+}
+
+.list {
+    display: grid;
+    grid-template-columns: 5fr 2fr 5fr;
+}
+
+.arr {
+    border-radius: 50px;
+    border: 0.3vh solid var(--cl-orange);
+    height: 6.5vh;
+    width: 6.5vh;
+    transition: 0.2s linear;
+    cursor: pointer;
+}
+
+.right {
+    justify-self: end;
+}
+
+.arr:hover {
+    background-color: var(--cl-orange);
+}
+
+.arr-w {
+    height: 3.5vh;
+    filter: invert(46%) sepia(67%) saturate(845%) 
+    hue-rotate(342deg) brightness(93%) contrast(86%);
+    margin: 1.3vh;
+    transition: 0.2s linear;
+}
+
+.lt {
+    rotate: -135deg;
+}
+
+.rt {
+    rotate: 45deg;
+}
+
+.arr:hover .arr-w{
+    filter: invert(1);
+}
+
+.list-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+}
+
+.list-tr {
+    width: 1vh;
+    height: 1vh;
+    background-color: var(--cl-orange);
+    cursor: pointer;
+    align-self: center;
+}
+
+.tr2 {
+    background-color: rgb(209, 209, 209);
+    width: 0.8vh;
+    height: 0.8vh;
+}

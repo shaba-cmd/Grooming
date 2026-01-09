@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(253,253,253);
+}
+
+.up{
+    text-decoration: none;
+}
+
+h1 {
+    font-family: "El Messiri", serif;
+    font-weight: 400;
+}
+
+:root {
+    --cl-orange: #df6b2c;
+    --cl-brown: #322C28;
+    --cl-white: #FFFFFF;
+    --cl-gray: #ececec;
+    --fs-small: 2.3vh;
+    --fs-medium: 3.2vh;
+    --fs-large: 9vh;
+}
+
+.bd-rd {
+    border-radius: 3.5vh;
+}
+
+.container{
+    margin: 0 20vh;
+}
+
+.navig {
+    display: grid;
+    grid-template: 1fr / 1.5fr 4fr 2fr;
+    align-items: center;
+    margin-top: 3vh;
+}
+
+.logo {
+    font-family: "El Messiri", serif;
+    font-size: 3.5vh; 
+    color: var(--cl-orange);  
+}
+
+.spisok {
+    list-style: none;
+    display: grid;
+    grid-template: 1fr / repeat(6, 1fr);
+    padding: 0;
+    justify-items: center;
+}
+
+.nav {
+    color: var(--cl-brown);
+    text-transform: uppercase;
+    font-size: 1.8vh;
+    font-weight: 500;
+}
+
+.num{
+    display: flex;
+    justify-content: end;
+}
+
+.num2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.circle-one {
+    border-radius: 50px;
+    background-color: var(--cl-gray);
+    margin-right: 1.5vh;
+}
+
+.circle-two {
+    border-radius: 50px;
+    background-color: var(--cl-white);
+    height: 3.5vh;
+    margin: 1.2vh;
+    transition: 0.2s linear;
+}
+
+.circle-one:hover .circle-two {
+    background-color: var(--cl-orange);
+}
+
+.phone {
+    height: 2.3vh;
+    margin: 0.6vh;
+    transition: 0.2s linear;
+}
+
+.circle-one:hover .phone {
+    filter: grayscale(1) brightness(2);
+}
+
+.phone-number {
+    font-size: 2vh;
+    font-weight: 600;
+    color: var(--cl-brown);
+}
+
